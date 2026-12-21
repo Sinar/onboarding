@@ -14,6 +14,16 @@ Content under `docs/` is the source of truth.
 
 Run a build before committing content changes.
 
+## Prerequisites
+
+- [uv](https://docs.astral.sh/uv/) — build tool, see Commands
+- [gh CLI](https://cli.github.com/manual/installation) — authenticated
+  via `gh auth login` with a token that has `repo`, `read:org` and
+  `project` scopes; the org-level GraphQL workflows in this file
+  (project membership, issue fields) fail without the `project` scope
+- `gh` resolves the repo from the git remote — commands run as
+  `Sinar/onboarding` by default
+
 ## CI/CD conventions
 
 - `.github/workflows/deploy.yml`: PRs → build-only; push to `main` →
