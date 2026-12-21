@@ -1,0 +1,50 @@
+# AGENTS.md — Sinar/onboarding
+
+## What this repo is
+
+Zensical (Material theme) documentation site, published at
+https://onboarding.sinarproject.org via GitHub Actions → GitHub Pages.
+Content under `docs/` is the source of truth.
+
+## Commands
+
+- `uv sync` — install dependencies
+- `uv run zensical serve` — live preview at http://127.0.0.1:8000/
+- `uv run zensical build` — static build into `site/` (gitignored)
+
+Run a build before committing content changes.
+
+## CI/CD conventions
+
+- `.github/workflows/deploy.yml`: PRs → build-only; push to `main` →
+  build + deploy-pages. Path-filtered to `docs/**`, `zensical.toml`,
+  `pyproject.toml`, the workflow itself — README/template-only PRs
+  correctly get no CI run
+- Pages: source = GitHub Actions, custom domain
+  `onboarding.sinarproject.org` (first-time setup in README Deployment)
+
+## Content conventions
+
+- Every content page follows the structure in CONTRIBUTING.md
+  ("Writing a content page"): key concept → how it works/participate →
+  Videos / Slides / Core reading → See also. Omit empty sections
+- Sections need an `index.md` to serve at their path (`/culture/`,
+  `/open-knowledge/`); child pages at `/<section>/<page>/`
+  (Zensical `use_directory_urls`)
+- Content issue work: use the `Content page` issue template
+  (`.github/ISSUE_TEMPLATE/content_page.md`)
+- Source documents (`*.docx`, `*.pptx`) are local-only, gitignored —
+  never commit them; content derived from them goes in `docs/`
+
+## GitHub conventions
+
+- Issue/PR bodies follow the repo's templates
+  (`.github/ISSUE_TEMPLATE/`) even when created via `gh` CLI
+- Issue/PR comments must be **self-contained**: inline the full
+  content in the comment. Never reference drafts that exist only in
+  a working session or untracked files ("as approved/drafted
+  earlier" points nowhere for issue readers)
+- Issue #4 (open-culture flow structure) is type **Feature**, tracked
+  in org project **Site content Project Management** (#12); follow-up
+  comments on it are styled as feature updates
+- Commit style: conventional prefixes — `docs:`, `ci:` (see git log)
