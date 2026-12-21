@@ -1,48 +1,76 @@
-# <Name> Repository
+# Onboarding — Sinar Project
 
-This repository contains the code, resources & artifacts for
-<repo or project name> at Sinar Project.
+> General-purpose civic tech onboarding hub — guided introductions to projects,
+> communities, and workflows for contributors and organizations.
 
-Sinar's GitHub repository template — use it for new repositories, or copy
-the [.github folder](.github/) into an existing repo for issue & PR templates.
-This is similar to an [abstract](https://simple.wikipedia.org/wiki/Abstract_(summary)).
+This repository contains the source of the Sinar Project onboarding site,
+built with [Zensical](https://zensical.org). Content lives under `docs/` and is
+published at: **[onboarding.sinarproject.org](https://onboarding.sinarproject.org)**
 
-Default license CC-BY-SA-4.0 (content) — for code repos, replace with AGPL-3.0.
+## What is this?
 
-<Delete these lines when customising for your new repository.>
+The onboarding hub provides guided paths for newcomers to civic tech —
+getting up to speed on projects, tools, communities, and workflows. The
+content is open and reusable: any civic tech organization can adapt it for
+their own onboarding needs.
 
-## Key Features
+The hub also hosts the **Sinar Civic Tech Meetups community handbook** —
+a Community of Practice introduction to civic tech in Malaysia.
 
-- <feature>
-- <feature>
+## Key features
 
-## Usage / HOWTO
+- Guided onboarding paths for civic tech projects, communities, and workflows
+- Open and reusable — any civic tech organization can adapt the content
+- Fast, searchable docs site built with [Zensical](https://zensical.org)
 
-- <instruction> The [.github folder](.github/) can be copied and
-  added/committed into existing repo folder to enable issue & PR template
-  features.
-- <sample commands here where relevant>
+## Local development
 
-The code in the script does:
-- <step 1>
-- <step 2>
+Requires Python 3.11+ and [uv](https://docs.astral.sh/uv/).
 
-Or, for a content repository, write the equivalent how-to-use guide:
+```bash
+uv tool install zensical
+zensical serve   # live preview at http://127.0.0.1:8000/
+zensical build   # build the static site into site/
+```
 
-This guide shows how to use <resource>:
-- <step 1>
-- <step 2>
+Alternatively, install with pip:
 
-## Troubleshooting / FAQ
+```bash
+pip install zensical
+```
 
-- <common problem — and its solution>
+## Project structure
+
+```
+.
+├── docs/               # site content (Markdown pages)
+│   └── index.md        # home page
+├── .github/            # issue & PR templates
+├── zensical.toml       # site configuration (to be added)
+└── pyproject.toml      # project & dependency configuration (to be added)
+```
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add a page and for local
+preview steps. Please also read our [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Deployment
+
+Merges to `main` are automatically built and deployed to GitHub Pages
+(custom domain `onboarding.sinarproject.org`) via GitHub Actions.
+Pull requests run a build-only validation.
+
+## License
+
+This repository is dual-licensed:
+
+- **Code & configuration** — [AGPL-3.0](LICENSE)
+- **Documentation content** under `docs/` —
+  [CC-BY-SA-4.0](LICENSE-CONTENT.md)
 
 ## Credits
 
-Maintained by <maintainer / team>. Contributions welcome — see
-[CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
-
-## Legal
-
-Licensed under [CC-BY-SA-4.0](LICENSE) — see the LICENSE file for details.
-<Replace with the license applicable to your repository.>
+Initial content adapted from
+[Sinar's onboarding doc](https://docs.google.com/document/d/1_lN_PvuHXsP4tpgCNV_TJTDlrnK3X2Cjbq7GCX6VY3s/edit?usp=sharing).
+Maintained by [@samqi](https://github.com/samqi). Contributions welcome.
