@@ -40,8 +40,12 @@ tech in Malaysia.
 
 ## How to participate
 
-Participants can engage in the community both online and offline. The
-only requirement is to believe in open collaboration. Participants
+Participants can engage in the community both online and offline.
+Online, the community gathers on
+[Mattermost / Kopitiam](https://kopitiam.sinarproject.org/sinar-project/channels/town-square) —
+see [Community](../culture/community.md) for the channels and the
+shared tools we use day to day. The only requirement is to believe in
+open collaboration. Participants
 come from all fields and not necessarily from an engineering
 background — the community includes people from design, the legal
 profession, social activism, writing, and others.
@@ -72,7 +76,8 @@ between main sprints.
 
 ## Activities
 
-Ideas that the community has run or proposed:
+Ideas that are being proposed based on open source development
+adjusted for modern times:
 
 - Install fests — Linux, software, open models
 - Sprints — content & software coding
@@ -82,13 +87,10 @@ Ideas that the community has run or proposed:
 - Hardware hacks
 - Workshops and mentoring in open source projects
 
-Topics, panels, and discussions have included Malaysian open source
-history and civic tech, civic tech in the AI age, government and
-parliamentary document archives (Govdocs & ParDocs), resilience with
-WiFi and meshtastic, open source alternatives to common suites,
-digital resilience with DIY NAS, cloud and data centres, gamified
-civic tech, and upstreaming stories with international civic tech
-projects.
+Topics, panels, and discussions are proposed by the community at
+each cycle — any participant can put one on the agenda, spanning
+open source culture, civic tech in the AI age, digital resilience,
+and upstreaming stories with international civic tech projects.
 
 ## See also
 
