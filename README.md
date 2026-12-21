@@ -32,15 +32,9 @@ are being tracked in
 Requires Python 3.11+ and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-uv tool install zensical
-zensical serve   # live preview at http://127.0.0.1:8000/
-zensical build   # build the static site into site/
-```
-
-Alternatively, install with pip:
-
-```bash
-pip install zensical
+uv sync                 # install dependencies (pyproject.toml + uv.lock)
+uv run zensical serve   # live preview at http://127.0.0.1:8000/
+uv run zensical build   # build the static site into site/
 ```
 
 ## Project structure
