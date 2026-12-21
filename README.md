@@ -70,6 +70,23 @@ First-time setup (already applied — only needed if recreating the site):
 - DNS (Cloudflare, `sinarproject.org` zone): `CNAME` `onboarding` →
   `sinar.github.io`
 
+## Adapting this site
+
+This hub is open and reusable — any civic tech organization can run
+their own onboarding site. To adapt it:
+
+- `zensical.toml` — replace site name, URL, author, repo URL, copyright
+- `README.md` — replace title, links, credits, and the custom domain
+  in Deployment
+- `CONTRIBUTING.md` and `.github/ISSUE_TEMPLATE/` — replace org
+  channels and contribution guidelines
+- Licenses stay: code is AGPL-3.0, and documentation content is
+  CC BY-SA 4.0 — attribution and share-alike are required when reusing
+  the content
+- Enable GitHub Pages: Settings → Pages → Source: **GitHub Actions**,
+  add your custom domain, and point DNS at your org's Pages host —
+  see the first-time setup note in Deployment
+
 ## License
 
 This repository is dual-licensed:
