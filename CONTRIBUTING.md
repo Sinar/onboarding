@@ -34,3 +34,41 @@ For further guidelines, see the org-level
   [Code of Conduct](CODE_OF_CONDUCT.md)
 
 **Thank you for contributing!**
+
+## Writing a content page
+
+Every content page follows a shared structure — key concept first, then
+how it works, then media/reading lists. Omit sections that don't apply;
+the invariant part is the concept → media/reading flow.
+
+```
+# <Page title>
+
+> One-sentence "key concept" summary of the topic.
+
+## Key concept
+
+<2–4 paragraphs: what this is, why it matters, how it relates to the
+topic. Cross-link related pages.>
+
+## How it works / how to participate
+
+<How the thing operates in practice, or concrete steps to get
+involved.>
+
+## Videos
+
+- [Title](link) — one-line note on why it's worth watching
+
+## Slides
+
+- [Deck title](link) — relevant slide range or takeaway
+
+## Core reading
+
+- [Title](link) — one-line note on why it's core
+
+## See also
+
+- Related pages on this site
+```
