@@ -1,0 +1,10 @@
+[project]
+name = "onboarding"
+version = "0.1.0"
+description = "Sinar Project onboarding hub — guided introductions to civic tech projects, communities, and workflows"
+readme = "README.md"
+license = "AGPL-3.0-only"
+requires-python = ">=3.11"
+dependencies = [
+    "zensical",
+]

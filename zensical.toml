@@ -1,0 +1,6 @@
+site_name = "Sinar Project Onboarding"
+site_url = "https://onboarding.sinarproject.org"
+site_description = "General-purpose civic tech onboarding hub — guided introductions to projects, communities, and workflows for contributors and organizations."
+site_author = "Sinar Project"
+repo_url = "https://github.com/Sinar/onboarding"
+copyright = "Code & configuration: AGPL-3.0 · Documentation content: CC BY-SA 4.0"

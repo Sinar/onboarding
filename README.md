@@ -46,8 +46,9 @@ pip install zensical
 ├── docs/               # site content (Markdown pages)
 │   └── index.md        # home page
 ├── .github/            # issue & PR templates
-├── zensical.toml       # site configuration (to be added)
-└── pyproject.toml      # project & dependency configuration (to be added)
+│   └── workflows/      # build & deploy workflow
+├── zensical.toml       # site configuration
+└── pyproject.toml      # project & dependency configuration
 ```
 
 ## Contributing
@@ -60,6 +61,14 @@ preview steps. Please also read our [Code of Conduct](CODE_OF_CONDUCT.md).
 Merges to `main` are automatically built and deployed to GitHub Pages
 (custom domain `onboarding.sinarproject.org`) via GitHub Actions.
 Pull requests run a build-only validation.
+
+First-time setup (already applied — only needed if recreating the site):
+
+- Repo Settings → Pages → Build and deployment → Source: **GitHub Actions**
+- Custom domain: `onboarding.sinarproject.org`, then enforce HTTPS once
+  the certificate issues
+- DNS (Cloudflare, `sinarproject.org` zone): `CNAME` `onboarding` →
+  `sinar.github.io`
 
 ## License
 
