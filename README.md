@@ -17,6 +17,10 @@ their own onboarding needs.
 The hub also hosts the **Sinar Civic Tech Meetups community handbook** —
 a Community of Practice introduction to civic tech in Malaysia.
 
+Content sections in progress — **Open culture** and **Open knowledge** —
+are being tracked in
+[issue #4](https://github.com/Sinar/onboarding/issues/4).
+
 ## Key features
 
 - Guided onboarding paths for civic tech projects, communities, and workflows

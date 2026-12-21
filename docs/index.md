@@ -6,9 +6,16 @@ organizations.
 
 This site will host:
 
-- General onboarding paths for civic tech projects, communities, and workflows
+- [Open culture](culture/) — how we work in the open: open culture,
+  code of conduct, community, and getting started
+- [Open knowledge](open-knowledge/) — core knowledge of open source,
+  open content, and open standards
+- General onboarding paths for civic tech projects, communities, and
+  workflows
 - The Sinar Civic Tech Meetups community handbook — a Community of
   Practice introduction to civic tech in Malaysia
 
 Content is in progress. Initial material is being adapted from
-[Sinar's onboarding doc](https://docs.google.com/document/d/1_lN_PvuHXsP4tpgCNV_TJTDlrnK3X2Cjbq7GCX6VY3s/edit?usp=sharing).
+[Sinar's onboarding doc](https://docs.google.com/document/d/1_lN_PvuHXsP4tpgCNV_TJTDlrnK3X2Cjbq7GCX6VY3s/edit?usp=sharing)
+and is being tracked as
+[issue #4](https://github.com/Sinar/onboarding/issues/4).
