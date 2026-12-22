@@ -74,6 +74,11 @@ Run a build before committing content changes.
   content in the comment. Never reference drafts that exist only in
   a working session or untracked files ("as approved/drafted
   earlier" points nowhere for issue readers)
+- GitHub issue/PR content must link files with their GitHub web
+  (blob) URL — e.g.
+  `https://github.com/Sinar/onboarding/blob/main/README.md` — never
+  the non-web form (`.../onboarding/main/README.md`) or a bare repo
+  path, so every link resolves for issue readers
 - Issue #4 (open-culture flow structure) is type **Feature**, tracked
   in org project **Site content Project Management** (#12); follow-up
   comments on it are styled as feature updates
