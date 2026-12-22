@@ -10,8 +10,6 @@ This site hosts:
   code of conduct, community, and getting started
 - [Open knowledge](open-knowledge/) — core knowledge of open source,
   open content, and open standards
-- General onboarding paths for civic tech projects, communities, and
-  workflows
 - [Community handbook](handbook/) — the Sinar Civic Tech Meetups
   community handbook, a Community of Practice introduction to
   civic tech in Malaysia
