@@ -45,6 +45,11 @@ Run a build before committing content changes.
   (`.github/ISSUE_TEMPLATE/content_page.md`)
 - Source documents (`*.docx`, `*.pptx`) are local-only, gitignored —
   never commit them; content derived from them goes in `docs/`
+- `docs/culture/code-of-conduct.md` mirrors the repo's
+  `CODE_OF_CONDUCT.md` — update both together. Exception: the page's
+  Enforcement section deliberately defers to the Get Involved page
+  for contact (no email on the site, pending a spam-resistant
+  reporting channel)
 
 ## GitHub conventions
 

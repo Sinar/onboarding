@@ -94,5 +94,6 @@ and upstreaming stories with international civic tech projects.
 
 ## See also
 
+- [Code of conduct](../culture/code-of-conduct.md)
 - [Open culture](../culture/)
 - [Community](../culture/community.md)
