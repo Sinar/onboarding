@@ -42,13 +42,26 @@ uv run zensical build   # build the static site into site/
 
 ```
 .
-├── docs/               # site content (Markdown pages)
-│   └── index.md        # home page
-├── .github/            # issue & PR templates
-│   └── workflows/      # build & deploy workflow
-├── zensical.toml       # site configuration
-└── pyproject.toml      # project & dependency configuration
+├── docs/                    # site content (Markdown pages)
+│   ├── index.md             # home page
+│   ├── culture/             # open culture, code of conduct,
+│   │                        #   community, getting started
+│   ├── open-knowledge/      # open source, open content,
+│   │                        #   open standards
+│   └── handbook/            # community handbook
+├── .github/                 # issue & PR templates
+│   └── workflows/           # build & deploy workflow
+├── zensical.toml            # site configuration
+└── pyproject.toml          # project & dependency configuration
 ```
+
+## Content sources
+
+Content under `docs/` is the source of truth for the site. The
+original source documents (`*.docx`, `*.pptx`) are local-only and
+gitignored — never committed; content derived from them lives in
+`docs/`. External links are not validated by the build — see
+[AGENTS.md](AGENTS.md#testing) for the verification conventions.
 
 ## Contributing
 
