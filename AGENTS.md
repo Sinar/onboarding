@@ -33,6 +33,21 @@ Run a build before committing content changes.
 - Pages: source = GitHub Actions, custom domain
   `onboarding.sinarproject.org` (first-time setup in README Deployment)
 
+## Testing
+
+- This repo has **no unit-test framework** — it is a Zensical docs
+  site; validation is functional, performed by the build itself
+- `uv run zensical build` validates all internal links and footnotes
+  by default (unresolved references, invalid links and anchors)
+- Local preview (`uv run zensical serve`) runs the same build +
+  validation, plus manual visual checks; CI runs the identical build
+- Only the deploy job is CI-exclusive — it skips PRs by design and
+  is validated post-merge on push to `main`
+- PR checklist "tests" items: point at build/CI evidence — for
+  workflow changes, cite the run that validates the change (build
+  pre-merge, deploy post-merge); never leave a checklist box
+  unchecked with only an "(n/a)" note
+
 ## Content conventions
 
 - Every content page follows the structure in CONTRIBUTING.md
