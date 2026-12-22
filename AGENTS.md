@@ -43,6 +43,10 @@ Run a build before committing content changes.
   validation, plus manual visual checks; CI runs the identical build
 - Only the deploy job is CI-exclusive — it skips PRs by design and
   is validated post-merge on push to `main`
+- **External links are not validated** — the build never fetches
+  external URLs; verify them manually (or via a link-checking pass)
+  when adding content, and never carry over URLs from source
+  documents unverified
 - PR checklist "tests" items: point at build/CI evidence — for
   workflow changes, cite the run that validates the change (build
   pre-merge, deploy post-merge); never leave a checklist box
@@ -87,5 +91,6 @@ Run a build before committing content changes.
   creates the PR: labels matching the change type (`bug` /
   `documentation` / `enhancement`, or `ci` for workflow/config
   changes), the milestone inherited from the resolved issue (or the
-  current repo milestone), and project 12 membership — via
-  `gh pr edit` or the Projects API
+  current repo milestone), and project 12 membership — set via
+  `gh api` (REST/GraphQL); `gh pr edit` is broken for these fields
+  (Projects-classic deprecation)
