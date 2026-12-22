@@ -18,8 +18,8 @@ for documents, GitHub for code and issues.
 
 ## How to participate — beyond code
 
-You don't need to write code to make an impact. Everyday skills
-matter:
+You don't need to write code to make an impact — these are good
+first contributions, and everyday skills matter:
 
 - **Content** — talking, reading, writing; culture & localisation
 - **Language translation** — with the global community, e.g. via

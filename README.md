@@ -14,7 +14,8 @@ getting up to speed on projects, tools, communities, and workflows. The
 content is open and reusable: any civic tech organization can adapt it for
 their own onboarding needs.
 
-The hub also hosts the **Sinar Civic Tech Meetups community handbook** —
+The hub also hosts the **[Sinar Civic Tech Meetups community
+handbook](https://onboarding.sinarproject.org/handbook/)** —
 a Community of Practice introduction to civic tech in Malaysia.
 
 Content sections in progress — **Open culture** and **Open knowledge** —

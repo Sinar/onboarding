@@ -5,74 +5,65 @@
 
 ## Key concept
 
-Civic Tech Meetups are public-facing Community of Practice gatherings
-focusing on civic technologies and digital rights topics. The Sinar
-Project Civic Tech Meetups are a grassroots social movement that aims
-to deepen civic engagement and connections between society and
-citizens. You can find like-minded partners in the community, achieve
-your ideas in a grassroots approach, and then release the results
-under an open-source license, letting people build upon your
+The Sinar Project Civic Tech Meetups are a grassroots social movement
+that aims to deepen civic engagement and connections between society
+and citizens. You can find like-minded partners in the community,
+achieve your ideas in a grassroots approach, and then release the
+results under an open-source license, letting people build upon your
 foundations.
-
-The meetups use both online and offline approaches. They utilize
-various internet tools and host a milestone sprint session every two
-months. Participants propose different projects and look for
-volunteers. Oftentimes, in addition to main sprints, project teams
-hold their own meetups and sessions separately. This approach
-encourages grassroots idea realization, fostering active engagement
-rather than a passive one.
 
 ## Community of Practice
 
-The Community of Practice is the regular gathering of people who are
-interested in civic tech and digital rights — the place where regular
-updates can be discussed with various individuals and organisations,
-including civil society organisations and potentially government
+The meetups are public-facing Community of Practice gatherings — the
+regular coming-together of people interested in civic tech and
+digital rights, where updates are discussed with individuals and
+organisations, including civil society and potentially government
 servants too.
 
 A community of practice ensures consistent, localised, and culturally
-relevant messaging in the area of open source and civic tech. This
-consistency is important for building a community that supports open
-source and ensuring that local nuances are reflected. To further
-support this, community members have access to this civic tech
-community digital handbook, which serves as an introduction to civic
-tech in Malaysia.
-
-## How to participate
-
-Participants can engage in the community both online and offline.
-Online, the community gathers on
-[Mattermost / Kopitiam](https://kopitiam.sinarproject.org/sinar-project/channels/town-square) —
-see [Community](../culture/community.md) for the channels and the
-shared tools we use day to day. The only requirement is to believe in
-open collaboration. Participants
-come from all fields and not necessarily from an engineering
-background — the community includes people from design, the legal
-profession, social activism, writing, and others.
-
-Can't write code? Not at all a problem — there are other roles:
-
-- **Community Organiser** — convenes and coordinates the community
-- **Meetup Host** — runs the gatherings
-- **Facilitator** — bridges the gap between tech & non-tech
-- **Committers** — contribute regularly to projects
-- **Project Owners** — maintain project repositories
-- **Speakers** — share knowledge at sessions and panels
-- **Volunteers** — help with events and operations
-- **Content & Translators** — write and localise material
-
-Levelling up your participation:
-
-1. **Commit** — start contributing to a project
-2. **Collaborate** — work with others on sprints and sessions
-3. **Push/Merge** — take ownership of changes and reviews
-4. **Automate** — build tooling so others can build on your work
+relevant messaging for open source and civic tech — important for
+building a community that supports open source while local nuances
+are reflected. This handbook is part of that support: an
+introduction to civic tech in Malaysia.
 
 ## Cadence
 
-Meetups run as milestone sprint sessions every two months, on Saturday
-mornings. Project teams also hold their own meetups and sessions
-between main sprints.
+Meetups run as milestone sprint sessions every two months, on
+Saturday mornings — encouraging grassroots idea realization and
+active, rather than passive, engagement. Project teams also hold
+their own meetups and sessions between main sprints.
+
+## How to participate
+
+The only requirement is to believe in open collaboration — and you
+don't need to write code. Participants come from all fields: design,
+the legal profession, social activism, writing, and others. Online,
+the community gathers on
+[Mattermost / Kopitiam](https://kopitiam.sinarproject.org/sinar-project/channels/town-square) —
+see [Community](../culture/community.md) for channels and shared
+tools. All participation follows our
+[Code of conduct](../culture/code-of-conduct.md). Not sure where to
+start? Content and translation are good first contributions — see
+[Community](../culture/community.md) for the beyond-code ways in.
+
+Roles you can take — everything revolves around projects (repos):
+
+On GitHub and in the org:
+
+- **Observer** — watching the projects before joining; everyone
+      starts here until they become a member of the Sinar org. Not
+      encouraged as a destination — the community only works when
+      you participate
+- **Committers** — contribute regularly to a project
+- **Project Owners** — maintain a project's repository
+
+At the meetups themselves:
+
+- **Visitor / Participant** — attend and take part; no membership
+      needed, and everyone starts here
+- **Speakers** — project owners or members sharing their project,
+      or anything interesting, to get people involved
+- **Volunteers** — help with events and operations
 
 ## Activities
 
@@ -94,6 +85,7 @@ and upstreaming stories with international civic tech projects.
 
 ## See also
 
+- [Get started](../culture/get-started.md)
 - [Code of conduct](../culture/code-of-conduct.md)
 - [Open culture](../culture/)
 - [Community](../culture/community.md)
