@@ -47,6 +47,10 @@ Run a build before committing content changes.
   external URLs; verify them manually (or via a link-checking pass)
   when adding content, and never carry over URLs from source
   documents unverified
+- **Verify external links sandboxed** — when checking external
+  (especially possibly-hijacked) URLs, use server-side fetch tools
+  or sandboxed environments; avoid raw local fetches
+  (curl/wget/local link checkers) against untrusted domains
 - PR checklist "tests" items: point at build/CI evidence — for
   workflow changes, cite the run that validates the change (build
   pre-merge, deploy post-merge); never leave a checklist box

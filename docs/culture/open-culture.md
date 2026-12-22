@@ -36,6 +36,11 @@ working on all four, but our expertise lies in enabling the
 environment: reusing and building tools for electronic
 communication and access via open technologies and methodologies.
 
+These goals are a subset of the
+[Declaration on Parliamentary Openness](https://web.archive.org/web/20160113064743/http://www.openingparliament.org/declaration)
+— civil society's shared principles for parliamentary transparency,
+drafted by the international parliamentary monitoring community.
+
 ## See also
 
 - [Code of conduct](code-of-conduct.md)

@@ -28,7 +28,7 @@ back to open source tools for civic tech.
 ## Core reading
 
 - [FOSS: A General Introduction](https://en.wikibooks.org/wiki/FOSS_A_General_Introduction) (e-book)
-- [FOSS Licensing Handbook](https://ungppublication-a6d5c.grafica-adv.kratmu.com/wp-content/uploads/sites/3/2021/01/FOSS-Licensing-Handbook-EN.pdf) (UNDP) — copyright and licensing in depth
+- [FOSS Licensing Handbook](http://iosn.net/licensing/foss-licensing-primer/foss-licensing-final.pdf) (UNDP-APDIP) — copyright and licensing in depth
 - [Free Culture](https://www.free-culture.cc/freeculture.pdf) (Lawrence Lessig)
 
 ## See also
