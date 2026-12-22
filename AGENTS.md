@@ -83,3 +83,9 @@ Run a build before committing content changes.
   in org project **Site content Project Management** (#12); follow-up
   comments on it are styled as feature updates
 - Commit style: conventional prefixes — `docs:`, `ci:` (see git log)
+- Fill PR tracking fields on creation, regardless of who (or what)
+  creates the PR: labels matching the change type (`bug` /
+  `documentation` / `enhancement`, or `ci` for workflow/config
+  changes), the milestone inherited from the resolved issue (or the
+  current repo milestone), and project 12 membership — via
+  `gh pr edit` or the Projects API
