@@ -19,11 +19,19 @@ material and resources.
    and say hello
 3. Read the [Code of conduct](code-of-conduct.md) — it is the
    baseline for all our spaces
-4. Browse this hub — start with [Open culture](open-culture.md)
-   and [Open knowledge](../open-knowledge/)
+4. Browse this hub — start with [Open culture](open-culture.md) and
+   [Open knowledge](../open-knowledge/); for no-code ways to
+   contribute first, see [Community](community.md)
 5. To propose a change to this site: open an issue first, then a
    pull request — see
    [CONTRIBUTING.md](https://github.com/Sinar/onboarding/blob/main/CONTRIBUTING.md)
+
+## Levelling up
+
+1. **Commit** — start contributing to a project
+2. **Collaborate** — work with others on sprints and sessions
+3. **Push/Merge** — take ownership of changes and reviews
+4. **Automate** — build tooling so others can build on your work
 
 ## See also
 
